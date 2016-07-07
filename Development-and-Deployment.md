@@ -14,7 +14,7 @@ This is a single file project
 
 In the source file, remote url is set to
 
-> `/wisnuc/appifi-bootstrap/release/appifi-bootstrap.js.sha1`
+> /wisnuc/appifi-bootstrap/release/appifi-bootstrap.js.sha1
 
 That is, the `appifi-bootstrap.js.sha1` in `release` branch of `appifi-bootstrap` is used for auto-updating `appifi-bootstrap`.
 
