@@ -8,9 +8,11 @@ This project has `master` and `release` branches, defaults to `release` branch.
 
 This is a single file project
 
-`appifi-bootstrap-update.js` is the source file.
+appifi-bootstrap-update.js is the source file.
 
-`appifi-bootstrap-update.packed.js` is the packed and deployed version.
+appifi-bootstrap-update.packed.js is the packed version.
+
+**appifi-bootstrap-update.packed.js in release branch is deployed.**
 
 In the source file, remote url is set to
 
