@@ -16,7 +16,7 @@ appifi-bootstrap-update.packed.js is the packed version.
 
 In the source file, remote url is set to
 
-> /wisnuc/appifi-bootstrap/release/appifi-bootstrap.js.sha1
+**https://raw.githubusercontent.com/wisnuc/appifi-bootstrap/release/appifi-bootstrap.js.sha1**
 
 That is, the `appifi-bootstrap.js.sha1` in `release` branch of `appifi-bootstrap` is used for auto-updating `appifi-bootstrap`.
 
