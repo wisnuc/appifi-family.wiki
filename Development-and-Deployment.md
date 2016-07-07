@@ -34,6 +34,12 @@ The default branch (master) of `appifi-release` project is used for appifi deplo
 
 source project, defaults to `master`. When running `prepare.sh` script, this branch is merged to `appifi-release` project
 
+Before preparing a new release, appifi should be shrinkwrapped. It is recommended to delete the whole node_modules folder and re-install everything.
+
+Don't forget to include dev modules
+
+`npm shrinkwrap --dev`
+
 ## appifi-release
 
 deploy project, only `master` branch. appifi source is merged into this project, and published via github release.
