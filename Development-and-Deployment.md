@@ -22,8 +22,22 @@ That is, the `appifi-bootstrap.js.sha1` in `release` branch of `appifi-bootstrap
 
 ## appifi-bootstrap
 
-appifi
+This project has `master`, `staging` and `release` branches, defaults to `release`.
 
-appifi-release
+In `src/worker.js`, release url is set to
 
-appifi-recipes
+**https://api.github.com/repos/wisnuc/appifi-release/releases**
+
+The default branch (master) of `appifi-release` project is used for appifi deployment.
+
+## appifi
+
+source project, defaults to `master`. When running `prepare.sh` script, this branch is merged to `appifi-release` project
+
+## appifi-release
+
+deploy project, only `master` branch. appifi source is merged into this project, and published via github release.
+
+## appifi-recipes
+
+Not related to other projects in terms of deployment.
